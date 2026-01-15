@@ -1,0 +1,28 @@
+{
+  "name": "cse-department-management",
+  "version": "1.0.0",
+  "description": "CSE Department Management System with Face Recognition Attendance",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "server": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build",
+    "download-models": "node scripts/download-models.js",
+    "setup": "npm run install-all && npm run download-models"
+  },
+  "keywords": [
+    "cse",
+    "department",
+    "attendance",
+    "face-recognition"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
+  }
+}
